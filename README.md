@@ -1,14 +1,14 @@
 # Take package. Use package. Happy.
 
 A tidy cave of independent R packages made by
-[**Rohan R (rotsl)**](https://github.com/rotsl).
+[**Rohan R (rotsl)**](https://rotsl.r-universe.dev/builds)
 
 ---
 
 ## Status
-
+[![name status badge](https://rotsl.r-universe.dev/badges/:name)](https://rotsl.r-universe.dev/)
 [![packages status badge](https://rotsl.r-universe.dev/badges/:packages)](https://rotsl.r-universe.dev/packages)
-[![registry status badge](https://rotsl.r-universe.dev/badges/:registry)](https://rotsl.r-universe.dev/)
+[![datasets status badge](https://rotsl.r-universe.dev/badges/:datasets)](https://rotsl.r-universe.dev/datasets)
 [![articles status badge](https://rotsl.r-universe.dev/badges/:articles)](https://rotsl.r-universe.dev/articles)
 
 ---
@@ -202,7 +202,7 @@ flowchart LR
 - [Source](https://github.com/biologyautomation/edgar-r)
 
 ---
-# 5. crossStatR
+# 5. crossStatR [Under Development]
 
 One stats tool. Many science numbers. Version **0.99.2**.
 
